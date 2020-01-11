@@ -23,7 +23,7 @@ only VSCode seems to work right now.  http://godotsharp.net/how-to/debug-your-mo
 
 - VS 2019
   - This extension at least attaches, but throws exceptions when hitting a breakpoint: https://marketplace.visualstudio.com/items?itemName=GordianDotNet.VSMonoDebugger0d62&ssr=false#overview
-
+    - I filed an issue on this here: https://github.com/GordianDotNet/VSMonoDebugger/issues/15#issuecomment-573358190
 
 
 
