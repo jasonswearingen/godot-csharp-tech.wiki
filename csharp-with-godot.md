@@ -5,6 +5,7 @@ c#
 nuget packages
 -------------
 
+generally [follow the instructions here](https://docs.godotengine.org/en/latest/getting_started/scripting/c_sharp/c_sharp_basics.html#using-nuget-packages-in-godot) but you need to adjust it based on the following:  (*FYI, [pull request to the docs repo has been made](https://github.com/godotengine/godot-docs/pull/3038)*)
 1. add nuget package to your project via VSCode, as per:
 2. adjust your .csproj reference to be like:
             <PackageReference Include="Newtonsoft.Json">
