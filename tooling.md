@@ -9,7 +9,7 @@ magicaVoxel
   - output to ```.obj``` for import into godot.
   - inside godot, you can assign your own texture.
 - drawbacks:
- - can't assign your own UV's per face.  maybe some workarounds using blender as intermediate step, but annoying.
+  - can't assign your own UV's per face.  maybe some workarounds using blender as intermediate step, but annoying.
 
 IDE
 ==========
