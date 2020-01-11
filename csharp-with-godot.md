@@ -21,6 +21,10 @@ debugging
 ---
 only VSCode seems to work right now.  http://godotsharp.net/how-to/debug-your-mono-godot-project/
 
+- VS 2019
+  - This extension at least attaches, but throws exceptions when hitting a breakpoint: https://marketplace.visualstudio.com/items?itemName=GordianDotNet.VSMonoDebugger0d62&ssr=false#overview
+
+
 
 
 new charp projects
