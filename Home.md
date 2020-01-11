@@ -1,1 +1,3 @@
-see other pages in this wiki
+how to use
+-------
+- see other pages in this wiki
