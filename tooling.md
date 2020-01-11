@@ -1,0 +1,17 @@
+asset creation
+==============
+
+magicaVoxel
+-----------
+- export process:
+  - ```tab``` to world view and move to ground before export (otherwise model floats in the air)
+  - defaults to 1vox=0.1f  (10 voxels per 1 meter).  This can be changed in MagicaVoxel config, but best stick to these defaults.
+  - output to ```.obj``` for import into godot.
+  - inside godot, you can assign your own texture.
+- drawbacks:
+ - can't assign your own UV's per face.  maybe some workarounds using blender as intermediate step, but annoying.
+
+IDE
+==========
+use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new functionality though, because it includes better intellisense (for .net framework)
+
