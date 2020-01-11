@@ -15,3 +15,7 @@ IDE
 ==========
 use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new functionality though, because it includes better intellisense (for .net framework), but debugging Mono with it seems broken.
 
+documentation
+==============
+- diagram generation: https://www.diagram.codes/
+
