@@ -33,4 +33,3 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - 3dbuzz archive, including dev art
   - https://archive.org/details/3dbuzz-archive
   - https://www.reddit.com/r/gamedev/comments/ekhzsd/3dbuzz_closing_doors_all_content_released_for_free/fddm16u/
-
