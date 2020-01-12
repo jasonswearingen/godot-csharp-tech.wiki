@@ -1,4 +1,4 @@
-asset creation
+3d asset creation
 ==============
 
 magicaVoxel
@@ -11,6 +11,12 @@ magicaVoxel
 - drawbacks:
   - can't assign your own UV's per face.  maybe some workarounds using blender as intermediate step, but annoying.
 
+godot game tools (*untested*)
+----------------
+- for easy use of mixamo animations in your game.
+- https://www.gamefromscratch.com/post/2019/12/11/Godot-Game-Tools-Mixamo-To-Blender-Made-Easy.aspx
+
+
 IDE
 ==========
 use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new functionality though, because it includes better intellisense (for .net framework), but debugging Mono with it seems broken.
@@ -18,4 +24,5 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 documentation
 ==============
 - diagram generation: https://www.diagram.codes/
+
 
