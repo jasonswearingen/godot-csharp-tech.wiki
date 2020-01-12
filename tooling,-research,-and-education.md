@@ -1,8 +1,9 @@
-3d asset creation
-==============
+# tooling
 
-magicaVoxel
------------
+## 3d asset creation
+
+
+### magicaVoxel
 - export process:
   - ```tab``` to world view and move to ground before export (otherwise model floats in the air)
   - defaults to 1vox=0.1f  (10 voxels per 1 meter).  This can be changed in MagicaVoxel config, but best stick to these defaults.
@@ -11,18 +12,22 @@ magicaVoxel
 - drawbacks:
   - can't assign your own UV's per face.  maybe some workarounds using blender as intermediate step, but annoying.
 
-godot game tools (*untested*)
-----------------
+### godot game tools (*untested*)
 - for easy use of mixamo animations in your game.
 - https://www.gamefromscratch.com/post/2019/12/11/Godot-Game-Tools-Mixamo-To-Blender-Made-Easy.aspx
 
 
-IDE
-==========
+## IDE
 use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new functionality though, because it includes better intellisense (for .net framework), but debugging Mono with it seems broken.
 
-documentation
-==============
+## documentation
 - diagram generation: https://www.diagram.codes/
 
+# Research...
+## news websites
+- https://www.gamefromscratch.com/
+
+## assets
+- https://devga.me
+- https://armorpaint.org/
 
