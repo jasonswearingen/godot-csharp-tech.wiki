@@ -19,6 +19,7 @@
 ### godot game tools (*untested*)
 - for easy use of mixamo animations in your game.
 - https://www.gamefromscratch.com/post/2019/12/11/Godot-Game-Tools-Mixamo-To-Blender-Made-Easy.aspx
+- also look at: https://godotforums.org/discussion/21624/mixamo-godot-script-for-blender#latest
 
 
 ## IDE
@@ -42,3 +43,4 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
 - good low polly assets by single author: https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
 - https://craftpix.net/freebies/free-stone-3d-low-poly-models/
+- paid assets at turbosquid and sketchfab.com
