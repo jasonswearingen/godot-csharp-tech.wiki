@@ -3,7 +3,7 @@
 ## 3d asset creation
 - list of tools: https://devga.me/free/3d-graphic-applications/
   - [related reddit thread](https://www.reddit.com/r/gamedev/comments/atjuy0/simple_3d_modeling_software_for_3d_game_assets/)
-
+- daz3d's interactive license looks compelling.
 
 
 
