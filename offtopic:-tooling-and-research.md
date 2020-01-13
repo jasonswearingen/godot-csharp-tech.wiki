@@ -36,3 +36,4 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - food 3d models: https://kenney.nl/assets/food-kit
 - interesting map gen software: https://www.wonderdraft.net/
 - https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
+- good low polly assets by single author: https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
