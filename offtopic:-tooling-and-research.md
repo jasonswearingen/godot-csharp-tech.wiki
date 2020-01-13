@@ -1,6 +1,7 @@
 # tooling
 
 ## 3d asset creation
+- list of tools: https://devga.me/free/3d-graphic-applications/
 
 
 ### magicaVoxel
