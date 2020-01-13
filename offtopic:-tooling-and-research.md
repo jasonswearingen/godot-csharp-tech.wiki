@@ -2,6 +2,9 @@
 
 ## 3d asset creation
 - list of tools: https://devga.me/free/3d-graphic-applications/
+  - [related reddit thread](https://www.reddit.com/r/gamedev/comments/atjuy0/simple_3d_modeling_software_for_3d_game_assets/)
+
+
 
 
 ### magicaVoxel
@@ -38,3 +41,4 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - interesting map gen software: https://www.wonderdraft.net/
 - https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
 - good low polly assets by single author: https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
+- https://craftpix.net/freebies/free-stone-3d-low-poly-models/
