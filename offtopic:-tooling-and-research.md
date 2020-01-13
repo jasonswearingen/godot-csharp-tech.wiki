@@ -44,7 +44,7 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - good low polly assets by single author: https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
 - https://craftpix.net/freebies/free-stone-3d-low-poly-models/
 - paid assets at turbosquid and sketchfab.com
-
+  - and can use unity asset store stuff too: https://www.reddit.com/r/Unity3D/comments/8j03wt/any_low_poly_3d_asset_kit_for_a_medieval_fantasy/
 ## shaders
 - fxaa for godot: https://gist.github.com/cart/7d2da58eb28c75c0952787f29f3e562f
   - [thread on it here](https://godotforums.org/discussion/21464/no-fxaa-support-in-godot-3-1#latest)
