@@ -56,3 +56,8 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 
 ## math
 - basics summary: https://godotforums.org/discussion/18480/godot-3d-vector-physics-cheat-sheet#latest
+
+## obfuscation
+- https://www.eziriz.com/reactor_features.htm
+- https://www.gapotchenko.com/eazfuscator.net/features
+- https://github.com/mkaring/ConfuserEx
