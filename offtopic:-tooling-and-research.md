@@ -53,6 +53,10 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 - https://github.com/Zylann/godot_heightmap_plugin
   - https://godotengine.org/asset-library/asset/380
   - 
+## procedural graphics
+- https://randommomentania.com/2018/11/godot-surface-tool-tutorial/?unapproved=248&moderation-hash=2983bc95ce9991e9fb4620327b69b043#comment-248
+- https://stackoverflow.com/questions/10551555/need-an-algorithm-for-3d-vectors-intersection
+
 
 ## math
 - basics summary: https://godotforums.org/discussion/18480/godot-3d-vector-physics-cheat-sheet#latest
