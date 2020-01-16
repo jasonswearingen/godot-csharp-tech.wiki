@@ -31,3 +31,10 @@ new charp projects
 --------
 - Unsafe code
   - put ```<AllowUnsafeBlocks>true</AllowUnsafeBlocks>``` in your ```.csproj``` file, in the ```<PropertyGroup>``` that includes ``` <TargetFrameworkVersion>```
+
+# Jittering / Stuttering
+Beware the GC!  For the Ball Run demo project, here are ways I removed stutter:
+1. unlock VSync.
+2. VSync, but also call ```GC.Collect(GC.MaxGeneration, GCCollectionMode.Optimized, false, false);``` every frame
+
+conversely, if you have VSync without calling ```GC.Collect()``` you will see jitter.
