@@ -43,3 +43,9 @@ conversely, if you have VSync without calling ```GC.Collect()``` you will see ji
 - https://godotengine.org/qa/55525/how-do-you-profile-mono-projects
   - https://github.com/godotengine/godot/pull/34382
   - https://github.com/godotengine/godot/pull/26513
+
+# other projects
+
+- Gladiator 2094:  Godot FPS made with C#
+  - https://www.reddit.com/r/godot/comments/eprdar/made_an_fps_using_only_godots_c_beta_download/
+  - https://github.com/CathodeRayBlues/Gladiator-2094
