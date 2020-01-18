@@ -59,6 +59,8 @@ use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new f
 
 ## voxel
 - https://github.com/CloneDeath/MagicaVoxel-Importer-with-Extensions/blob/master/addons/MagicaVoxel_Importer_with_Extensions/GreedyMeshGenerator.gd
+- https://www.youtube.com/watch?v=i-AskdAeOnI
+- https://github.com/orosmatthew/Voxelverse/blob/master/Chunk.gd
 
 ## math
 - basics summary: https://godotforums.org/discussion/18480/godot-3d-vector-physics-cheat-sheet#latest
