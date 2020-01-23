@@ -1,5 +1,11 @@
-c#
+using this in your godot project
 ====
+1. use a Mono version of Godot 3.2
+2. Change your ```yourproject.csproj``` to use ```.NET Framework v4.7.2```
+  - This is because this code uses .NetStandard 2.0 libraries.  
+  - If you still get build errors because of things like ```Span<>``` missing, you need to uninstall your nuget packages and reinstall
+3. If you are still having problems, try out one of this repo's ```demo-projects``` and make sure that works.
+
 
 
 nuget packages
