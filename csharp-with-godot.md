@@ -25,13 +25,11 @@ generally [follow the instructions here](https://docs.godotengine.org/en/latest/
 
 debugging
 ---
-only VSCode seems to work right now.  http://godotsharp.net/how-to/debug-your-mono-godot-project/
-
+- VSCode debugging  http://godotsharp.net/how-to/debug-your-mono-godot-project/
 - VS 2019
-  - This extension at least attaches, but throws exceptions when hitting a breakpoint: https://marketplace.visualstudio.com/items?itemName=GordianDotNet.VSMonoDebugger0d62&ssr=false#overview
-    - I filed an issue on this here: https://github.com/GordianDotNet/VSMonoDebugger/issues/15#issuecomment-573358190
+  - can use vs2019 to debug: https://docs.godotengine.org/en/stable/getting_started/scripting/c_sharp/c_sharp_basics.html#configuring-vs-2019-for-debugging
 
-
+- get godot to open your cs files in VS2019: https://www.reddit.com/r/godot/comments/eyygbg/a_solution_to_connect_godot_and_visual_studio/
 
 new charp projects
 --------
