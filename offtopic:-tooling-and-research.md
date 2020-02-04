@@ -1,7 +1,9 @@
 # tooling
 
 ## marketing/pr
-- screenshot software https://getgreenshot.org/downloads/ (free)
+- screenshot software https://getgreenshot.org/downloads/ (free, oss)
+- gif software https://www.screentogif.com/ (free, oss)
+
 
 ## 3d asset creation
 - list of tools: https://devga.me/free/3d-graphic-applications/
