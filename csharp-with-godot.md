@@ -33,6 +33,7 @@ debugging
 
 new charp projects
 --------
+- setting up your ```.csproj``` guide ***(REALLY GOOD!)***: https://giulianob.svbtle.com/godot-csharp-setup
 - Unsafe code
   - put ```<AllowUnsafeBlocks>true</AllowUnsafeBlocks>``` in your ```.csproj``` file, in the ```<PropertyGroup>``` that includes ``` <TargetFrameworkVersion>```
 
