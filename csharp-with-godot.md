@@ -47,6 +47,7 @@ conversely, if you have VSync without calling ```GC.Collect()``` you will see ji
 **also** look into interpolation issues from physics process to render process
 
 # Profiling
+profiling seems broken.  maybe the jetbrains tool works?  will try when i can.
 - https://godotengine.org/qa/55525/how-do-you-profile-mono-projects
   - https://github.com/godotengine/godot/pull/34382
   - https://github.com/godotengine/godot/pull/26513
