@@ -43,6 +43,8 @@ Beware the GC!  For the Ball Run demo project, here are ways I removed stutter:
 
 conversely, if you have VSync without calling ```GC.Collect()``` you will see jitter.  Not sure why VSync causes problems with normal GC collections.
 
+**also** look into interpolation issues from physics process to render process
+
 # Profiling
 - https://godotengine.org/qa/55525/how-do-you-profile-mono-projects
   - https://github.com/godotengine/godot/pull/34382
