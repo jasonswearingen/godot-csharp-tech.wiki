@@ -26,6 +26,8 @@
 - https://www.gamefromscratch.com/post/2019/12/11/Godot-Game-Tools-Mixamo-To-Blender-Made-Easy.aspx
 - also look at: https://godotforums.org/discussion/21624/mixamo-godot-script-for-blender#latest
 
+## 2d art tools
+- http://mypaint.org/
 
 ## IDE
 use ```VSCode``` for debugging godot.  ```VS2019``` is nicer for exploring new functionality though, because it includes better intellisense (for .net framework), but debugging Mono with it seems broken.
