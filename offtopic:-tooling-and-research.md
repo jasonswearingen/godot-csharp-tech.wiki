@@ -3,6 +3,8 @@
 ## marketing/pr
 - screenshot software https://getgreenshot.org/downloads/ (free, oss)
 - gif software https://www.screentogif.com/ (free, oss)
+- video edit software: https://www.openshot.org/  (free, oss)
+
 
 
 ## 3d asset creation
