@@ -4,6 +4,7 @@
 - screenshot software https://getgreenshot.org/downloads/ (free, oss)
 - gif software https://www.screentogif.com/ (free, oss)
 - video edit software: https://www.openshot.org/  (free, oss)
+- photo editing: http://www.photoscape.org
 
 
 
